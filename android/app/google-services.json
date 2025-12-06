@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "513956596360",
+    "project_id": "rbac-645ca",
+    "storage_bucket": "rbac-645ca.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:513956596360:android:b3ba51105bf31d968aed3d",
+        "android_client_info": {
+          "package_name": "com.example.rbac_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAQjYhfHxPWZ1esnPT9xoRpnfrIL_XjpVY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:513956596360:android:ec5bee13f114f56c8aed3d",
+        "android_client_info": {
+          "package_name": "com.example.rbac_app_clean"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAQjYhfHxPWZ1esnPT9xoRpnfrIL_XjpVY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
